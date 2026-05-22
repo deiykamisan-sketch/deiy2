@@ -1,0 +1,146 @@
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+
+header {
+    background: #0d1117;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+
+nav {
+    background: #161b22;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: #58a6ff;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: white;
+}
+
+
+.container {
+    flex: 1;
+    padding: 20px;
+}
+
+
+.post {
+    background: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.post h3 {
+    margin-top: 0;
+}
+
+
+footer {
+    background: #0d1117;
+    color: #ccc;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+}
+
+
+.form-box {
+    width: 350px;
+    margin: 50px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.form-box h2 {
+    margin-bottom: 20px;
+}
+
+.form-box input,
+.form-box textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.form-box button {
+    width: 100%;
+    padding: 10px;
+    background: #161b22;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form-box button:hover {
+    background: #58a6ff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+
+.feedback-box {
+    background: white;
+    padding: 15px;
+    margin: 15px auto;
+    width: 500px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.feedback-box h3 {
+    margin: 0;
+    color: #0d1117;
+}
+
+.feedback-box .email {
+    font-size: 13px;
+    color: gray;
+    margin-bottom: 10px;
+}
+
+.feedback-box .comment {
+    margin-bottom: 10px;
+}
+
+.feedback-box .actions a {
+    margin-right: 10px;
+    text-decoration: none;
+    color: #58a6ff;
+    font-weight: bold;
+}
+
+.feedback-box .actions a:hover {
+    color: black;
+}
